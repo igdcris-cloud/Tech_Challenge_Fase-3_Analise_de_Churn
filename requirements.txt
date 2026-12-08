@@ -1,0 +1,4 @@
+# Bibliotecas utilizadas nas análises estatísticas e manipulação local
+# Nota: pyspark e awsglue são fornecidos nativamente pelo runtime AWS Glue 6.0
+numpy>=1.24.0
+pandas>=2.0.0
