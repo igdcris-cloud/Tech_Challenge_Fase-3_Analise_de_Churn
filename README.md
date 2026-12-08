@@ -1,6 +1,6 @@
 # Análise de Churn de Clientes Bancários — Tech Challenge Fase 3
 
-Projeto desenvolvido pelo **Grupo 51** na **Pós-Tech Data Analytics (FIAP)** com o objetivo de construir uma pipeline de dados em nuvem na **AWS** e responder a 10 perguntas analíticas sobre evasão (churn) de clientes bancários.
+Projeto desenvolvido pelo grupo na **Pós-Tech Data Analytics (FIAP)** com o objetivo de construir uma pipeline de dados em nuvem na **AWS** e responder a 10 perguntas analíticas sobre evasão (churn) de clientes bancários.
 
 ---
 
